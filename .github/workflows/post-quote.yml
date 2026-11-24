@@ -8,6 +8,11 @@
 # 3. The workflow will run automatically every 8 hours
 #
 # You can also trigger it manually from the Actions tab.
+#
+# State: after each post the bot commits bot-state.json back to the repo.
+# That keeps the state durable (the Actions cache is evicted after 7 idle
+# days) and counts as repository activity, so GitHub never auto-disables
+# this schedule under its 60-days-without-activity rule.
 
 name: Post Quote to Nostr
 
@@ -28,15 +33,26 @@ on:
 env:
   NODE_VERSION: '20'
 
+# Never run two posts at once: both would try to push bot-state.json.
+concurrency:
+  group: post-quote
+  cancel-in-progress: false
+
 jobs:
   post-quote:
     name: Post Quote
     runs-on: ubuntu-latest
-    
+    permissions:
+      contents: write # needed to commit bot-state.json
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      
+        with:
+          # Don't leave the write token in .git/config while npm packages run;
+          # only the commit step below gets it.
+          persist-credentials: false
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
@@ -45,15 +61,6 @@ jobs:
       
       - name: Install dependencies
         run: npm ci
-      
-      - name: Restore bot state
-        uses: actions/cache@v4
-        id: cache
-        with:
-          path: bot-state.json
-          key: bot-state-v1
-          restore-keys: |
-            bot-state-v1-
       
       - name: Show bot state (if exists)
         run: |
@@ -91,15 +98,25 @@ jobs:
           echo "Bot state:"
           cat bot-state.json 2>/dev/null || echo "No state file yet"
       
-      - name: Save bot state
-        if: always()
-        uses: actions/cache@v4
-        with:
-          path: bot-state.json
-          key: bot-state-v1-${{ github.run_id }}
-          restore-keys: |
-            bot-state-v1-
-      
+      - name: Commit bot state
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git add bot-state.json
+          if git diff --cached --quiet; then
+            echo "bot-state.json unchanged - nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update bot state [skip ci]"
+          REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          # Pick up anything pushed to the branch while the bot was running
+          git pull --rebase "$REMOTE" "$BRANCH"
+          git push "$REMOTE" "HEAD:$BRANCH"
+
       - name: Upload bot state artifact
         if: always()
         uses: actions/upload-artifact@v4
