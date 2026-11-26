@@ -117,22 +117,6 @@
       ]
     },
     {
-      "id": "julian-assange-003",
-      "text": "Capable, generous men do not create victims, they nurture them.",
-      "author": "Julian Assange",
-      "source": "Cypherpunks: Freedom and the Future of the Internet",
-      "year": 2012,
-      "tags": []
-    },
-    {
-      "id": "julian-assange-004",
-      "text": "Every time we witness an injustice and do not act, we train our character to be passive in its presence and thereby eventually lose all ability to defend ourselves and those we love.",
-      "author": "Julian Assange",
-      "source": "State and Terrorist Conspiracies",
-      "year": 2006,
-      "tags": []
-    },
-    {
       "id": "julian-assange-005",
       "text": "The internet, our greatest tool of emancipation, has been transformed into the most dangerous facilitator of totalitarianism we have ever seen.",
       "author": "Julian Assange",
@@ -158,10 +142,10 @@
     },
     {
       "id": "phil-zimmermann-002",
-      "text": "Pretty Good Privacy empowers people to take their privacy into their own hands. There has been a growing social need for it.",
+      "text": "PGP empowers people to take their privacy into their own hands. There has been a growing social need for it.",
       "author": "Philip Zimmermann",
-      "source": "Why I Wrote PGP",
-      "year": 1991,
+      "source": "Why I Wrote PGP (1999 update)",
+      "year": 1999,
       "tags": [
         "pgp",
         "privacy",
@@ -169,20 +153,8 @@
       ]
     },
     {
-      "id": "phil-zimmermann-003",
-      "text": "There is nothing quite so disempowering as a government that can read all your most intimate thoughts and correspondence.",
-      "author": "Philip Zimmermann",
-      "source": "Why I Wrote PGP",
-      "year": 1991,
-      "tags": [
-        "surveillance",
-        "government",
-        "privacy"
-      ]
-    },
-    {
       "id": "phil-zimmermann-004",
-      "text": "What if everyone believed that law-abiding citizens should use postcards for their mail? If a nonconformist tried to assert his privacy by using an envelope, it would draw suspicion.",
+      "text": "What if everyone believed that law-abiding citizens should use postcards for their mail? If a nonconformist tried to assert his privacy by using an envelope for his mail, it would draw suspicion.",
       "author": "Philip Zimmermann",
       "source": "Why I Wrote PGP",
       "year": 1991,
@@ -374,30 +346,6 @@
       ]
     },
     {
-      "id": "nick-szabo-003",
-      "text": "Advances in information technology have made possible the rise of a truly international currency that does not depend on a central bank.",
-      "author": "Nick Szabo",
-      "source": "Bit Gold",
-      "year": 2005,
-      "tags": [
-        "digitalcurrency",
-        "centralbank",
-        "international"
-      ]
-    },
-    {
-      "id": "nick-szabo-004",
-      "text": "Money, like written language, was one of the most important inventions of civilization.",
-      "author": "Nick Szabo",
-      "source": "Shelling Out: The Origins of Money",
-      "year": 2002,
-      "tags": [
-        "money",
-        "civilization",
-        "history"
-      ]
-    },
-    {
       "id": "jpb-001",
       "text": "Governments of the Industrial World, you weary giants of flesh and steel, I come from Cyberspace, the new home of Mind.",
       "author": "John Perry Barlow",
@@ -504,40 +452,6 @@
       ]
     },
     {
-      "id": "diffie-001",
-      "text": "The best defense against abusive government is an informed and active citizenry.",
-      "author": "Whitfield Diffie",
-      "source": "Congressional testimony",
-      "year": 1993,
-      "tags": [
-        "government",
-        "defense"
-      ]
-    },
-    {
-      "id": "diffie-002",
-      "text": "Public key cryptography is a revolution that puts control of privacy into the hands of the individual.",
-      "author": "Whitfield Diffie",
-      "source": "New Directions in Cryptography",
-      "year": 1976,
-      "tags": [
-        "cryptography",
-        "publickey",
-        "privacy"
-      ]
-    },
-    {
-      "id": "adam-back-004",
-      "text": "Bitcoin is the most significant computer science breakthrough in the last 20 years.",
-      "author": "Adam Back",
-      "source": "Conference speech",
-      "year": 2017,
-      "tags": [
-        "bitcoin",
-        "computerscience"
-      ]
-    },
-    {
       "id": "cody-wilson-001",
       "text": "The age of the printable gun has arrived, and there's nothing anyone can do about it.",
       "author": "Cody Wilson",
@@ -545,17 +459,6 @@
       "year": 2016,
       "tags": [
         "3dprinting"
-      ]
-    },
-    {
-      "id": "ross-ulbricht-001",
-      "text": "I wanted to empower people to make their own choices, to pursue their own happiness.",
-      "author": "Ross Ulbricht",
-      "source": "Letter to Judge Forrest",
-      "year": 2015,
-      "tags": [
-        "freedom",
-        "empowerment"
       ]
     },
     {
@@ -636,16 +539,6 @@
       ]
     },
     {
-      "id": "doctorow-002",
-      "text": "Anyone who says they have a system that's perfectly secure from attackers is lying.",
-      "author": "Cory Doctorow",
-      "source": "Little Brother",
-      "year": 2008,
-      "tags": [
-        "security"
-      ]
-    },
-    {
       "id": "bruce-schneier-001",
       "text": "Security is a process, not a product.",
       "author": "Bruce Schneier",
@@ -666,45 +559,10 @@
       ]
     },
     {
-      "id": "bruce-schneier-004",
-      "text": "Cryptography is the last defense of liberty in a world of total surveillance.",
-      "author": "Bruce Schneier",
-      "source": "Data and Goliath",
-      "year": 2015,
-      "tags": [
-        "cryptography",
-        "liberty",
-        "surveillance"
-      ]
-    },
-    {
-      "id": "antonopoulos-001",
-      "text": "Bitcoin isn't just money for the internet. It's a new form of money that is native to the internet.",
-      "author": "Andreas Antonopoulos",
-      "source": "Mastering Bitcoin",
-      "year": 2014,
-      "tags": [
-        "bitcoin",
-        "internet",
-        "money"
-      ]
-    },
-    {
-      "id": "antonopoulos-003",
-      "text": "Bitcoin is not just a currency. It's a platform for trust.",
-      "author": "Andreas Antonopoulos",
-      "source": "The Internet of Money",
-      "year": 2016,
-      "tags": [
-        "bitcoin",
-        "trust"
-      ]
-    },
-    {
       "id": "fiatjaf-001",
-      "text": "The simplest open protocol that is able to create a censorship-resistant global social network.",
+      "text": "The simplest open protocol that is able to create a censorship-resistant global \"social\" network once and for all.",
       "author": "fiatjaf",
-      "source": "Nostr Protocol Documentation",
+      "source": "Nostr protocol README",
       "year": 2020,
       "tags": [
         "nostr",
@@ -714,31 +572,20 @@
     },
     {
       "id": "moxie-001",
-      "text": "The ecosystem is moving towards consolidation because users don't want to run their own servers.",
+      "text": "People don’t want to run their own servers, and never will.",
       "author": "Moxie Marlinspike",
-      "source": "My First Impressions of Web3",
+      "source": "My first impressions of web3",
       "year": 2022,
       "tags": [
         "decentralization"
       ]
     },
     {
-      "id": "moxie-002",
-      "text": "End-to-end encryption should be the default for all communication.",
-      "author": "Moxie Marlinspike",
-      "source": "Signal blog",
-      "year": 2016,
-      "tags": [
-        "encryption",
-        "privacy"
-      ]
-    },
-    {
-      "id": "tim-may-006",
-      "text": "Strong cryptography can resist an unlimited amount of violence. No amount of coercive force will ever solve a math problem.",
-      "author": "Tim May",
-      "source": "Cypherpunks Mailing List",
-      "year": 1993,
+      "id": "assange-015",
+      "text": "Strong cryptography can resist an unlimited application of violence. No amount of coercive force will ever solve a math problem.",
+      "author": "Julian Assange",
+      "source": "Cypherpunks: Freedom and the Future of the Internet",
+      "year": 2012,
       "tags": [
         "cryptography",
         "violence",
@@ -758,7 +605,7 @@
     },
     {
       "id": "aaronswartz-004",
-      "text": "Those with access to these resources — students, librarians, scientists — have been given an enormous privilege. You get to feed at this banquet of knowledge while the rest of the world is locked out.",
+      "text": "Those with access to these resources — students, librarians, scientists — you have been given a privilege. You get to feed at this banquet of knowledge while the rest of the world is locked out.",
       "author": "Aaron Swartz",
       "source": "Guerilla Open Access Manifesto",
       "year": 2008,
@@ -786,28 +633,6 @@
       "tags": [
         "censorship",
         "internet",
-        "freedom"
-      ]
-    },
-    {
-      "id": "zooko-001",
-      "text": "User-controlled privacy is not a niche; it's a fundamental building block of a healthy and stable society.",
-      "author": "Zooko Wilcox",
-      "source": "Cypherpunk Technologies Press Release",
-      "year": 2023,
-      "tags": [
-        "privacy"
-      ]
-    },
-    {
-      "id": "zooko-002",
-      "text": "Privacy is the foundation that allows freedom of speech, thought, and association to thrive. Without it, these freedoms exist only on paper and can't be exercised in practice in a meaningful way.",
-      "author": "Zooko Wilcox",
-      "source": "Cypherpunk Technologies Press Release",
-      "year": 2023,
-      "tags": [
-        "privacy",
-        "freespeech",
         "freedom"
       ]
     },
