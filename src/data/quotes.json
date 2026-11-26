@@ -48,18 +48,6 @@
       ]
     },
     {
-      "id": "tim-may-005",
-      "text": "Crypto anarchy is not just about avoiding laws. It's about making certain laws unenforceable, and hence making them obsolete.",
-      "author": "Tim May",
-      "source": "Cypherpunks Mailing List",
-      "year": 1992,
-      "tags": [
-        "cryptoanarchy",
-        "law",
-        "enforcement"
-      ]
-    },
-    {
       "id": "eric-hughes-001",
       "text": "Privacy is necessary for an open society in the electronic age.",
       "author": "Eric Hughes",
@@ -165,35 +153,11 @@
       ]
     },
     {
-      "id": "david-chaum-001",
-      "text": "You can pay for access to a database, download a program, or have a prescription filled — without anyone being able to trace the transaction back to you.",
-      "author": "David Chaum",
-      "source": "Security Without Identification",
-      "year": 1985,
-      "tags": [
-        "privacy",
-        "transactions",
-        "anonymity"
-      ]
-    },
-    {
-      "id": "david-chaum-003",
-      "text": "I am very concerned that large transaction systems are being designed with no regard for privacy. Once in place they could lead to a world in which all transactions are tracked.",
-      "author": "David Chaum",
-      "source": "Communications of the ACM",
-      "year": 1985,
-      "tags": [
-        "privacy",
-        "surveillance",
-        "transactions"
-      ]
-    },
-    {
       "id": "david-chaum-004",
-      "text": "In one direction lies unprecedented scrutiny and control of people's lives; in the other, secure parity between individuals and organizations. The shape of society in the next century may depend on which approach predominates.",
+      "text": "In one direction lies unprecedented scrutiny and control of people's lives, in the other, secure parity between individuals and organizations. The shape of society in the next century may depend on which approach predominates.",
       "author": "David Chaum",
-      "source": "Security Without Identification: Transaction Systems to Make Big Brother Obsolete",
-      "year": 1985,
+      "source": "Achieving Electronic Privacy (Scientific American)",
+      "year": 1992,
       "tags": [
         "privacy",
         "surveillance"
@@ -201,7 +165,7 @@
     },
     {
       "id": "hal-finney-002",
-      "text": "I see Bitcoin as ultimately becoming a reserve currency for banks, playing much the same role as gold did in the early days of banking.",
+      "text": "I believe this will be the ultimate fate of Bitcoin, to be the \"high-powered money\" that serves as a reserve currency for banks that issue their own digital cash.",
       "author": "Hal Finney",
       "source": "BitcoinTalk Forum",
       "year": 2010,
@@ -209,29 +173,6 @@
         "bitcoin",
         "banking",
         "gold"
-      ]
-    },
-    {
-      "id": "hal-finney-003",
-      "text": "I'd like to think that decades from now, people will look back and see this time as the dawning of a new era of individual empowerment and freedom.",
-      "author": "Hal Finney",
-      "source": "BitcoinTalk Forum",
-      "year": 2013,
-      "tags": [
-        "bitcoin",
-        "freedom"
-      ]
-    },
-    {
-      "id": "hal-finney-004",
-      "text": "For Bitcoin to succeed and become secure, bitcoins must become vastly more expensive.",
-      "author": "Hal Finney",
-      "source": "BitcoinTalk Forum",
-      "year": 2011,
-      "tags": [
-        "bitcoin",
-        "security",
-        "economics"
       ]
     },
     {
@@ -257,14 +198,6 @@
         "security",
         "proofofwork"
       ]
-    },
-    {
-      "id": "hal-finney-007",
-      "text": "I would like to die peacefully in my sleep, knowing that I helped create a better world for those who come after me.",
-      "author": "Hal Finney",
-      "source": "BitcoinTalk Forum",
-      "year": 2013,
-      "tags": []
     },
     {
       "id": "wei-dai-001",
@@ -312,7 +245,7 @@
     },
     {
       "id": "wei-dai-005",
-      "text": "If you have a certain amount of time to spend on advancing the cause of greater personal privacy, can you do it better by using the time to learn about cryptography and develop the tools to protect privacy, or by convincing your government not to invade your privacy?",
+      "text": "If you have a certain amount of time to spend on advancing the cause of greater personal privacy (or freedom, or cryptoanarchy, or whatever), can you do it better by using the time to learn about cryptography and develop the tools to protect privacy, or by convincing your government not to invade your privacy?",
       "author": "Wei Dai",
       "source": "Cypherpunks mailing list",
       "year": 1995,
@@ -405,7 +338,7 @@
     },
     {
       "id": "snowden-002",
-      "text": "I don't want to live in a world where everything I do and say is recorded. That is not something I am willing to support or live under.",
+      "text": "I do not want to live in a world where everything I do and say is recorded. That is not something I am willing to support or live under.",
       "author": "Edward Snowden",
       "source": "The Guardian Interview",
       "year": 2013,
@@ -431,8 +364,8 @@
       "id": "snowden-004",
       "text": "Being a patriot doesn't mean prioritizing service to government above all else. Being a patriot means knowing when to protect your country, knowing when to protect your Constitution, knowing when to protect your countrymen, from the violations of and encroachments of adversaries.",
       "author": "Edward Snowden",
-      "source": "Permanent Record",
-      "year": 2019,
+      "source": "NBC News interview with Brian Williams",
+      "year": 2014,
       "tags": [
         "patriotism",
         "constitution",
@@ -452,58 +385,15 @@
       ]
     },
     {
-      "id": "cody-wilson-001",
-      "text": "The age of the printable gun has arrived, and there's nothing anyone can do about it.",
-      "author": "Cody Wilson",
-      "source": "Come and Take It",
-      "year": 2016,
-      "tags": [
-        "3dprinting"
-      ]
-    },
-    {
-      "id": "ross-ulbricht-002",
-      "text": "Every action I took was out of a desire to enable people to have freedom and control over their own lives.",
-      "author": "Ross Ulbricht",
-      "source": "Letter to Judge Forrest",
-      "year": 2015,
-      "tags": [
-        "freedom",
-        "autonomy"
-      ]
-    },
-    {
-      "id": "appelbaum-002",
-      "text": "We live in a golden age for surveillance. Everything you do can be captured.",
-      "author": "Jacob Appelbaum",
-      "source": "30C3 Congress",
-      "year": 2013,
-      "tags": [
-        "surveillance",
-        "privacy"
-      ]
-    },
-    {
       "id": "stallman-001",
-      "text": "Free software is a matter of liberty, not price. To understand the concept, you should think of 'free' as in 'free speech,' not as in 'free beer.'",
+      "text": "\"Free software\" is a matter of liberty, not price. To understand the concept, you should think of \"free\" as in \"free speech,\" not as in \"free beer.\"",
       "author": "Richard Stallman",
-      "source": "GNU Project",
-      "year": 1985,
+      "source": "The Free Software Definition",
+      "year": 2002,
       "tags": [
         "freesoftware",
         "liberty",
         "opensource"
-      ]
-    },
-    {
-      "id": "stallman-003",
-      "text": "Proprietary software is an injustice. It denies users freedom and keeps them divided and helpless.",
-      "author": "Richard Stallman",
-      "source": "Free Software, Free Society",
-      "year": 2002,
-      "tags": [
-        "proprietarysoftware",
-        "freedom"
       ]
     },
     {
@@ -614,17 +504,6 @@
       ]
     },
     {
-      "id": "ross-ulbricht-004",
-      "text": "I believed in the idea of giving people the freedom to buy and sell and connect with each other without the all-seeing eye of government watching every move.",
-      "author": "Ross Ulbricht",
-      "source": "Letter to Judge Forrest",
-      "year": 2015,
-      "tags": [
-        "freedom",
-        "privacy"
-      ]
-    },
-    {
       "id": "gilmore-001",
       "text": "The Net interprets censorship as damage and routes around it.",
       "author": "John Gilmore",
@@ -714,68 +593,8 @@
       ]
     },
     {
-      "id": "phil-zimmermann-005",
-      "text": "You use envelopes for postal mail. You use it for love letters, business letters and your medical records. The only way to create the digital equivalent of an envelope is to encrypt.",
-      "author": "Philip Zimmermann",
-      "source": "GrepLaw",
-      "year": 2003,
-      "tags": [
-        "encryption",
-        "privacy",
-        "email",
-        "envelopes"
-      ]
-    },
-    {
-      "id": "phil-zimmermann-006",
-      "text": "Most people are unaware of how visible email is. Email could be intercepted by a lot of parties along the way, it could be captured and logged, scanned and then used years later.",
-      "author": "Philip Zimmermann",
-      "source": "GrepLaw",
-      "year": 2003,
-      "tags": [
-        "email",
-        "surveillance",
-        "privacy",
-        "interception"
-      ]
-    },
-    {
-      "id": "phil-zimmermann-007",
-      "text": "In view of the serious implications of such a law, I abandoned my plans to charge for PGP in the hopes of achieving wider distribution.",
-      "author": "Philip Zimmermann",
-      "source": "GrepLaw",
-      "year": 2003,
-      "tags": [
-        "pgp",
-        "encryption",
-        "government",
-        "backdoors"
-      ]
-    },
-    {
-      "id": "phil-zimmermann-008",
-      "text": "I am active in policy space rather writing code, doing a lot of public speaking. There is a lot of need for activism now in the shadow of the Patriot Act.",
-      "author": "Philip Zimmermann",
-      "source": "GrepLaw",
-      "year": 2003,
-      "tags": [
-        "patriotact",
-        "surveillance"
-      ]
-    },
-    {
-      "id": "phil-zimmermann-009",
-      "text": "I am an engineer, not a mathematician. I try to find practical solutions to actual problems.",
-      "author": "Philip Zimmermann",
-      "source": "GrepLaw",
-      "year": 2003,
-      "tags": [
-        "cryptography"
-      ]
-    },
-    {
       "id": "hellman-001",
-      "text": "What is the greatest unsolved problem in cryptography today? Lack of user awareness.",
+      "text": "It was about twenty-five years ago that IEEE Spectrum, the general magazine for the IEEE called me and said, 'What is the greatest unsolved problem in cryptography today?' And I said, 'Lack of user awareness.' And I think it's still a problem.",
       "author": "Martin Hellman",
       "source": "Charles Babbage Institute Oral History",
       "year": 2004,
@@ -876,16 +695,6 @@
       ]
     },
     {
-      "id": "merkle-002",
-      "text": "A hash function should be a one-way function — easy to compute but difficult to reverse.",
-      "author": "Ralph Merkle",
-      "source": "A Certified Digital Signature",
-      "year": 1989,
-      "tags": [
-        "cryptography"
-      ]
-    },
-    {
       "id": "snowden-006",
       "text": "Bulk collection, which should become one of the dirtiest phrases in the language if we have any kind of decency.",
       "author": "Edward Snowden",
@@ -929,72 +738,6 @@
       "tags": [
         "privacy",
         "legal"
-      ]
-    },
-    {
-      "id": "snowden-010",
-      "text": "You can't awaken someone who's pretending to be asleep.",
-      "author": "Edward Snowden",
-      "source": "Joe Rogan Experience",
-      "year": 2019,
-      "tags": []
-    },
-    {
-      "id": "assange-008",
-      "text": "That's why our primary defense isn't law, but technology.",
-      "author": "Julian Assange",
-      "source": "Forbes",
-      "year": 2010,
-      "tags": [
-        "law",
-        "defense",
-        "wikileaks"
-      ]
-    },
-    {
-      "id": "assange-009",
-      "text": "Courage is contagious. If you demonstrate that individuals can leak something and go on to live a good life, it's tremendously incentivizing to people.",
-      "author": "Julian Assange",
-      "source": "Forbes",
-      "year": 2010,
-      "tags": [
-        "whistleblowing"
-      ]
-    },
-    {
-      "id": "assange-010",
-      "text": "Intelligence agencies keep things secret because they often violate the rule of law or of good behavior.",
-      "author": "Julian Assange",
-      "source": "Forbes",
-      "year": 2010,
-      "tags": [
-        "intelligence",
-        "secrecy",
-        "law",
-        "government"
-      ]
-    },
-    {
-      "id": "assange-011",
-      "text": "Stopping leaks is a new form of censorship. And in the same manner that very significant resources spent on China's firewall, the result is that anyone who's motivated can work around it.",
-      "author": "Julian Assange",
-      "source": "Forbes",
-      "year": 2010,
-      "tags": [
-        "censorship",
-        "leaks"
-      ]
-    },
-    {
-      "id": "assange-012",
-      "text": "The supply of leaks is very large. It's helpful for us to have more people in this industry. It's protective to us.",
-      "author": "Julian Assange",
-      "source": "Forbes",
-      "year": 2010,
-      "tags": [
-        "whistleblowing",
-        "transparency",
-        "leaks"
       ]
     },
     {
@@ -1190,16 +933,6 @@
       ]
     },
     {
-      "id": "jamie-bartlett-001",
-      "text": "The cypherpunks were troublemakers: controversial, radical, unrelenting, but also practical. They made things.",
-      "author": "Jamie Bartlett",
-      "source": "Cypherpunks Write Code, American Scientist",
-      "tags": [
-        "cypherpunk",
-        "code"
-      ]
-    },
-    {
       "id": "david-friedman-001",
       "text": "It is tempting to try for the best of both worlds—to restrict the privacy of bad people while protecting that of good, permit governments to collect detailed information about us but only allow it to be used for good purposes. But somebody must decide who are the good people and the bad, what purposes are worthy or unworthy. Whoever that somebody is will have his own agenda, his own purposes. Angels are in short supply.",
       "author": "David D. Friedman",
@@ -1318,7 +1051,7 @@
     },
     {
       "id": "hal-finney-011",
-      "text": "But there is another solution, one advocated forcefully by computer scientist David Chaum. Rather than relying on new laws and more government, Chaum looks to technical solutions. And these solutions rely on the ancient science devoted to keeping information confidential: cryptography.",
+      "text": "Rather than relying on new laws and more government, Chaum looks to technical solutions. And these solutions rely on the ancient science devoted to keeping information confidential: cryptography.",
       "author": "Hal Finney",
       "source": "Protecting privacy with electronic cash",
       "year": 1993,
@@ -1532,7 +1265,7 @@
     },
     {
       "id": "jerry-brito-002",
-      "text": "Cash is an escape valve in our increasingly intermediated and therefore surveilled world.",
+      "text": "[Cash] is an escape valve in our increasingly intermediated and therefore surveilled world.",
       "author": "Jerry Brito",
       "source": "The Case for Electronic Cash",
       "year": 2019,
@@ -1611,7 +1344,7 @@
     {
       "id": "peter-valkenburgh-001",
       "text": "Perhaps we never fully understand that balance until one of those secret rights disappears without warning, because no one even knew it mattered until it was gone.",
-      "author": "Peter Valkenburgh",
+      "author": "Peter Van Valkenburgh",
       "source": "Your Secret Right to Cash",
       "year": 2017,
       "tags": [
@@ -1624,7 +1357,7 @@
     {
       "id": "peter-valkenburgh-002",
       "text": "Cash is also pretty good for privacy because there's no camera that can capture every movement of a dollar bill every time it moves; it just wouldn't work.",
-      "author": "Peter Valkenburgh",
+      "author": "Peter Van Valkenburgh",
       "source": "Your Secret Right to Cash",
       "year": 2017,
       "tags": [
@@ -1976,7 +1709,7 @@
     },
     {
       "id": "steven-levy-009",
-      "text": "The government used to actually be able to control powerful crypto, because none of it existed outside its control. When the cow is in the barn, it's simple to keep it in the barn. But when an independent community started making breakthroughs and publishing papers, the task became more difficult.",
+      "text": "The government used to actually be able to control powerful crypto, because none of it existed outside its control (except maybe in foreign intelligence services that weren't eager to see it spread, either). When the cow is in the barn, it's simple to keep it in the barn. But when an independent community started making breakthroughs and publishing papers, the task became more difficult.",
       "author": "Steven Levy",
       "source": "The WELL - Crypto Discussion",
       "year": 2001,
