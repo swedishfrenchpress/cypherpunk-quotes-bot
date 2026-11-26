@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "lastUpdated": "2025-01-01T00:00:00Z",
+  "lastUpdated": "2026-11-26T00:00:00Z",
   "quotes": [
     {
       "id": "tim-may-001",
@@ -1369,7 +1369,6 @@
       "text": "The cypherpunks were troublemakers: controversial, radical, unrelenting, but also practical. They made things.",
       "author": "Jamie Bartlett",
       "source": "Cypherpunks Write Code, American Scientist",
-      "year": null,
       "tags": [
         "cypherpunk",
         "code"
@@ -2200,6 +2199,1130 @@
         "clinton",
         "key escrow",
         "politics"
+      ]
+    },
+    {
+      "id": "satoshi-nakamoto-001",
+      "text": "The root problem with conventional currency is all the trust that's required to make it work. The central bank must be trusted not to debase the currency, but the history of fiat currencies is full of breaches of that trust.",
+      "author": "Satoshi Nakamoto",
+      "source": "P2P Foundation forum",
+      "year": 2009,
+      "tags": [
+        "bitcoin",
+        "trust",
+        "money"
+      ]
+    },
+    {
+      "id": "satoshi-nakamoto-002",
+      "text": "Then strong encryption became available to the masses, and trust was no longer required. Data could be secured in a way that was physically impossible for others to access, no matter for what reason, no matter how good the excuse, no matter what.",
+      "author": "Satoshi Nakamoto",
+      "source": "P2P Foundation forum",
+      "year": 2009,
+      "tags": [
+        "encryption",
+        "privacy",
+        "trust"
+      ]
+    },
+    {
+      "id": "satoshi-nakamoto-003",
+      "text": "With e-currency based on cryptographic proof, without the need to trust a third party middleman, money can be secure and transactions effortless.",
+      "author": "Satoshi Nakamoto",
+      "source": "P2P Foundation forum",
+      "year": 2009,
+      "tags": [
+        "bitcoin",
+        "money",
+        "cryptography"
+      ]
+    },
+    {
+      "id": "satoshi-nakamoto-004",
+      "text": "Governments are good at cutting off the heads of a centrally controlled networks like Napster, but pure P2P networks like Gnutella and Tor seem to be holding their own.",
+      "author": "Satoshi Nakamoto",
+      "source": "Cryptography Mailing List",
+      "year": 2008,
+      "tags": [
+        "decentralization",
+        "p2p",
+        "censorship"
+      ]
+    },
+    {
+      "id": "satoshi-nakamoto-005",
+      "text": "It's very attractive to the libertarian viewpoint if we can explain it properly. I'm better with code than with words though.",
+      "author": "Satoshi Nakamoto",
+      "source": "Cryptography Mailing List",
+      "year": 2008,
+      "tags": [
+        "bitcoin",
+        "liberty",
+        "code"
+      ]
+    },
+    {
+      "id": "satoshi-nakamoto-006",
+      "text": "What is needed is an electronic payment system based on cryptographic proof instead of trust, allowing any two willing parties to transact directly with each other without the need for a trusted third party.",
+      "author": "Satoshi Nakamoto",
+      "source": "Bitcoin: A Peer-to-Peer Electronic Cash System",
+      "year": 2008,
+      "tags": [
+        "bitcoin",
+        "whitepaper",
+        "trust"
+      ]
+    },
+    {
+      "id": "satoshi-nakamoto-007",
+      "text": "WikiLeaks has kicked the hornet's nest, and the swarm is headed towards us.",
+      "author": "Satoshi Nakamoto",
+      "source": "BitcoinTalk Forum",
+      "year": 2010,
+      "tags": [
+        "bitcoin",
+        "wikileaks",
+        "censorship"
+      ]
+    },
+    {
+      "id": "satoshi-nakamoto-008",
+      "text": "Being open source means anyone can independently review the code. If it was closed source, nobody could verify the security. I think it's essential for a program of this nature to be open source.",
+      "author": "Satoshi Nakamoto",
+      "source": "BitcoinTalk Forum",
+      "year": 2009,
+      "tags": [
+        "opensource",
+        "security",
+        "bitcoin"
+      ]
+    },
+    {
+      "id": "satoshi-nakamoto-009",
+      "text": "A lot of people automatically dismiss e-currency as a lost cause because of all the companies that failed since the 1990's. I hope it's obvious it was only the centrally controlled nature of those systems that doomed them. I think this is the first time we're trying a decentralized, non-trust-based system.",
+      "author": "Satoshi Nakamoto",
+      "source": "P2P Foundation forum",
+      "year": 2009,
+      "tags": [
+        "decentralization",
+        "ecash",
+        "bitcoin"
+      ]
+    },
+    {
+      "id": "tim-may-019",
+      "text": "Any system which allows government to act to trace a transaction, or to trace a message, or to gain access to keys, essentially throws away the liberty-enhancing advantages of cryptography completely.",
+      "author": "Tim May",
+      "source": "True Nyms and Crypto Anarchy",
+      "year": 1996,
+      "tags": [
+        "surveillance",
+        "cryptography",
+        "keyescrow"
+      ]
+    },
+    {
+      "id": "tim-may-020",
+      "text": "What a government considers \"criminal\" or \"suspicious\" is often what it considers threatening to its exercise of power. Rhetoric about \"catching criminals\" misses this point: that governments typically use surveillance powers to control citizens.",
+      "author": "Tim May",
+      "source": "True Nyms and Crypto Anarchy",
+      "year": 1996,
+      "tags": [
+        "surveillance",
+        "government",
+        "power"
+      ]
+    },
+    {
+      "id": "tim-may-021",
+      "text": "Each major terrorist or criminal \"incident\"—Oklahoma City, TWA flight 800, pedophile rings on the Net, etc.—jumps us forward toward a totalitarian surveillance state. However, each new anonymous remailer, each new Web site, each new T1 link, etc., moves us forward in the direction of crypto anarchy.",
+      "author": "Tim May",
+      "source": "True Nyms and Crypto Anarchy",
+      "year": 1996,
+      "tags": [
+        "cryptoanarchy",
+        "surveillance",
+        "anonymity"
+      ]
+    },
+    {
+      "id": "tim-may-022",
+      "text": "The revolution will not be televised. The revolution *will*, however, be digitized.",
+      "author": "Tim May",
+      "source": "The Cyphernomicon",
+      "year": 1994,
+      "tags": [
+        "cryptoanarchy",
+        "revolution",
+        "cypherpunk"
+      ]
+    },
+    {
+      "id": "tim-may-023",
+      "text": "It may sound like newage trendiness, but strong crypto is \"technological empowerment.\" It literally gives power to individuals. Like Sam Colt, it makes them equal.",
+      "author": "Tim May",
+      "source": "The Cyphernomicon",
+      "year": 1994,
+      "tags": [
+        "cryptography",
+        "empowerment",
+        "individual"
+      ]
+    },
+    {
+      "id": "tim-may-025",
+      "text": "Governments will have a hard time collecting taxes, regulating the behavior of individuals and corporations (small ones at least), and generally coercing folks when it can't even tell what _continent_ folks are on!",
+      "author": "Tim May",
+      "source": "The Cyphernomicon",
+      "year": 1994,
+      "tags": [
+        "cryptoanarchy",
+        "government",
+        "jurisdiction"
+      ]
+    },
+    {
+      "id": "gilmore-004",
+      "text": "That's the kind of society I want to build. I want a guarantee - with physics and mathematics, not with laws - that we can give ourselves things like real privacy of personal communications.",
+      "author": "John Gilmore",
+      "source": "Privacy, Technology, and the Open Society (CFP '91)",
+      "year": 1991,
+      "tags": [
+        "privacy",
+        "cryptography",
+        "mathematics"
+      ]
+    },
+    {
+      "id": "gilmore-005",
+      "text": "Our computers are extensions of our minds. We should build them so that a thought written in the computer is as private as a thought held in our minds.",
+      "author": "John Gilmore",
+      "source": "Privacy, Technology, and the Open Society (CFP '91)",
+      "year": 1991,
+      "tags": [
+        "privacy",
+        "computing"
+      ]
+    },
+    {
+      "id": "gilmore-006",
+      "text": "If we get one seriously bad government, they'll have all the information they need to make an efficient police state and make it the last government.",
+      "author": "John Gilmore",
+      "source": "Privacy, Technology, and the Open Society (CFP '91)",
+      "year": 1991,
+      "tags": [
+        "surveillance",
+        "government",
+        "datacollection"
+      ]
+    },
+    {
+      "id": "gilmore-007",
+      "text": "When you buy or sell or communicate, money is going to change hands. If they can track the money, they can track the trade and the communication, and we lose the privacy involved.",
+      "author": "John Gilmore",
+      "source": "Privacy, Technology, and the Open Society (CFP '91)",
+      "year": 1991,
+      "tags": [
+        "financialprivacy",
+        "money",
+        "surveillance"
+      ]
+    },
+    {
+      "id": "gilmore-008",
+      "text": "We need to keep cash and anonymity legal. We'll need them as precedents for untraceable electronic cash and cryptographic anonymity.",
+      "author": "John Gilmore",
+      "source": "Privacy, Technology, and the Open Society (CFP '91)",
+      "year": 1991,
+      "tags": [
+        "cash",
+        "anonymity",
+        "ecash"
+      ]
+    },
+    {
+      "id": "eric-hughes-006",
+      "text": "An anonymous transaction system is not a secret transaction system. An anonymous system empowers individuals to reveal their identity when desired and only when desired; this is the essence of privacy.",
+      "author": "Eric Hughes",
+      "source": "A Cypherpunk's Manifesto",
+      "year": 1993,
+      "tags": [
+        "anonymity",
+        "privacy",
+        "manifesto"
+      ]
+    },
+    {
+      "id": "eric-hughes-007",
+      "text": "We don't much care if you don't approve of the software we write. We know that software can't be destroyed and that a widely dispersed system can't be shut down.",
+      "author": "Eric Hughes",
+      "source": "A Cypherpunk's Manifesto",
+      "year": 1993,
+      "tags": [
+        "code",
+        "decentralization",
+        "manifesto"
+      ]
+    },
+    {
+      "id": "eric-hughes-008",
+      "text": "Cypherpunks deplore regulations on cryptography, for encryption is fundamentally a private act. The act of encryption, in fact, removes information from the public realm.",
+      "author": "Eric Hughes",
+      "source": "A Cypherpunk's Manifesto",
+      "year": 1993,
+      "tags": [
+        "encryption",
+        "regulation",
+        "manifesto"
+      ]
+    },
+    {
+      "id": "wei-dai-006",
+      "text": "It's a community where the threat of violence is impotent because violence is impossible, and violence is impossible because its participants cannot be linked to their true names or physical locations.",
+      "author": "Wei Dai",
+      "source": "b-money proposal",
+      "year": 1998,
+      "tags": [
+        "cryptoanarchy",
+        "anonymity",
+        "bmoney"
+      ]
+    },
+    {
+      "id": "nick-szabo-006",
+      "text": "The problem, in a nutshell, is that our money currently depends on trust in a third party for its value. As many inflationary and hyperinflationary episodes during the 20th century demonstrated, this is not an ideal state of affairs.",
+      "author": "Nick Szabo",
+      "source": "Bit Gold",
+      "year": 2005,
+      "tags": [
+        "money",
+        "trust",
+        "inflation"
+      ]
+    },
+    {
+      "id": "nick-szabo-008",
+      "text": "A TTP that must be trusted by all users of a protocol becomes an arbiter of who may and may not use the protocol.",
+      "author": "Nick Szabo",
+      "source": "Trusted Third Parties are Security Holes",
+      "year": 2001,
+      "tags": [
+        "trust",
+        "security",
+        "decentralization"
+      ]
+    },
+    {
+      "id": "assange-013",
+      "text": "The universe believes in encryption. It is easier to encrypt information than it is to decrypt it.",
+      "author": "Julian Assange",
+      "source": "Cypherpunks: Freedom and the Future of the Internet",
+      "year": 2012,
+      "tags": [
+        "encryption",
+        "cryptography"
+      ]
+    },
+    {
+      "id": "assange-014",
+      "text": "Encryption is an embodiment of the laws of physics, and it does not listen to the bluster of states, even transnational surveillance dystopias.",
+      "author": "Julian Assange",
+      "source": "Cypherpunks: Freedom and the Future of the Internet",
+      "year": 2012,
+      "tags": [
+        "encryption",
+        "surveillance",
+        "state"
+      ]
+    },
+    {
+      "id": "the-mentor-001",
+      "text": "Yes, I am a criminal. My crime is that of curiosity. My crime is that of judging people by what they say and think, not what they look like. My crime is that of outsmarting you, something that you will never forgive me for.",
+      "author": "The Mentor",
+      "source": "The Conscience of a Hacker (Phrack #7)",
+      "year": 1986,
+      "tags": [
+        "hacker",
+        "manifesto",
+        "curiosity"
+      ]
+    },
+    {
+      "id": "the-mentor-002",
+      "text": "I am a hacker, and this is my manifesto. You may stop this individual, but you can't stop us all... after all, we're all alike.",
+      "author": "The Mentor",
+      "source": "The Conscience of a Hacker (Phrack #7)",
+      "year": 1986,
+      "tags": [
+        "hacker",
+        "manifesto",
+        "resistance"
+      ]
+    },
+    {
+      "id": "the-mentor-003",
+      "text": "We explore... and you call us criminals. We seek after knowledge... and you call us criminals. We exist without skin color, without nationality, without religious bias... and you call us criminals.",
+      "author": "The Mentor",
+      "source": "The Conscience of a Hacker (Phrack #7)",
+      "year": 1986,
+      "tags": [
+        "hacker",
+        "knowledge",
+        "manifesto"
+      ]
+    },
+    {
+      "id": "aaronswartz-005",
+      "text": "But sharing isn't immoral — it's a moral imperative. Only those blinded by greed would refuse to let a friend make a copy.",
+      "author": "Aaron Swartz",
+      "source": "Guerilla Open Access Manifesto",
+      "year": 2008,
+      "tags": [
+        "openaccess",
+        "sharing",
+        "copyright"
+      ]
+    },
+    {
+      "id": "aaronswartz-006",
+      "text": "With enough of us, around the world, we'll not just send a strong message opposing the privatization of knowledge — we'll make it a thing of the past. Will you join us?",
+      "author": "Aaron Swartz",
+      "source": "Guerilla Open Access Manifesto",
+      "year": 2008,
+      "tags": [
+        "openaccess",
+        "knowledge",
+        "activism"
+      ]
+    },
+    {
+      "id": "jpb-005",
+      "text": "The greatest constraint on your future liberties may come not from government but from corporate legal departments laboring to protect by force what can no longer be protected by practical efficiency or general social consent.",
+      "author": "John Perry Barlow",
+      "source": "The Economy of Ideas (WIRED)",
+      "year": 1994,
+      "tags": [
+        "copyright",
+        "liberty",
+        "corporations"
+      ]
+    },
+    {
+      "id": "jpb-006",
+      "text": "Trying to stop the spread of a really robust piece of information is about as easy as keeping killer bees South of the Border. The stuff just leaks.",
+      "author": "John Perry Barlow",
+      "source": "The Economy of Ideas (WIRED)",
+      "year": 1994,
+      "tags": [
+        "information",
+        "censorship"
+      ]
+    },
+    {
+      "id": "jpb-007",
+      "text": "Laws developed prior to consensus usually serve the already established few who can get them passed and not society as a whole.",
+      "author": "John Perry Barlow",
+      "source": "The Economy of Ideas (WIRED)",
+      "year": 1994,
+      "tags": [
+        "law",
+        "cyberspace",
+        "power"
+      ]
+    },
+    {
+      "id": "jpb-008",
+      "text": "Large institutions already claim to own the place, but most of the actual natives are solitary and independent, sometimes to the point of sociopathy. It is, of course, a perfect breeding ground for both outlaws and new ideas about liberty.",
+      "author": "John Perry Barlow",
+      "source": "Crime and Puzzlement",
+      "year": 1990,
+      "tags": [
+        "cyberspace",
+        "frontier",
+        "liberty"
+      ]
+    },
+    {
+      "id": "jpb-009",
+      "text": "You are terrified of your own children, since they are natives in a world where you will always be immigrants.",
+      "author": "John Perry Barlow",
+      "source": "A Declaration of the Independence of Cyberspace",
+      "year": 1996,
+      "tags": [
+        "cyberspace",
+        "declaration",
+        "government"
+      ]
+    },
+    {
+      "id": "jpb-010",
+      "text": "We will spread ourselves across the Planet so that no one can arrest our thoughts. We will create a civilization of the Mind in Cyberspace. May it be more humane and fair than the world your governments have made before.",
+      "author": "John Perry Barlow",
+      "source": "A Declaration of the Independence of Cyberspace",
+      "year": 1996,
+      "tags": [
+        "cyberspace",
+        "declaration",
+        "freedom"
+      ]
+    },
+    {
+      "id": "lessig-001",
+      "text": "Ours is the age of cyberspace. It, too, has a regulator. This regulator, too, threatens liberty. But so obsessed are we with the idea that liberty means \"freedom from government\" that we don't even see the regulation in this new space.",
+      "author": "Lawrence Lessig",
+      "source": "Code Is Law: On Liberty in Cyberspace (Harvard Magazine)",
+      "year": 2000,
+      "tags": [
+        "code",
+        "regulation",
+        "liberty"
+      ]
+    },
+    {
+      "id": "lessig-002",
+      "text": "Our choice is not between \"regulation\" and \"no regulation.\" The code regulates. It implements values, or not. It enables freedoms, or disables them. It protects privacy, or promotes monitoring. People choose how the code does these things. People write the code.",
+      "author": "Lawrence Lessig",
+      "source": "Code Is Law: On Liberty in Cyberspace (Harvard Magazine)",
+      "year": 2000,
+      "tags": [
+        "code",
+        "regulation",
+        "values"
+      ]
+    },
+    {
+      "id": "lessig-003",
+      "text": "But no thought is more dangerous to the future of liberty in cyberspace than this faith in freedom guaranteed by the code. For the code is not fixed. The architecture of cyberspace is not given.",
+      "author": "Lawrence Lessig",
+      "source": "Code Is Law: On Liberty in Cyberspace (Harvard Magazine)",
+      "year": 2000,
+      "tags": [
+        "code",
+        "architecture",
+        "liberty"
+      ]
+    },
+    {
+      "id": "berners-lee-001",
+      "text": "Why should you care? Because the Web is yours. It is a public resource on which you, your business, your community and your government depend.",
+      "author": "Tim Berners-Lee",
+      "source": "Long Live the Web (Scientific American)",
+      "year": 2010,
+      "tags": [
+        "web",
+        "openweb"
+      ]
+    },
+    {
+      "id": "berners-lee-002",
+      "text": "Free speech should be protected, too. The Web should be like a white sheet of paper: ready to be written on, with no control over what is written.",
+      "author": "Tim Berners-Lee",
+      "source": "Long Live the Web (Scientific American)",
+      "year": 2010,
+      "tags": [
+        "freespeech",
+        "web",
+        "censorship"
+      ]
+    },
+    {
+      "id": "berners-lee-003",
+      "text": "Accessing the information within an Internet packet is equivalent to wiretapping a phone or opening postal mail.",
+      "author": "Tim Berners-Lee",
+      "source": "Long Live the Web (Scientific American)",
+      "year": 2010,
+      "tags": [
+        "surveillance",
+        "netneutrality",
+        "privacy"
+      ]
+    },
+    {
+      "id": "berners-lee-004",
+      "text": "Decentralization is another important design feature. You do not have to get approval from any central authority to add a page or make a link.",
+      "author": "Tim Berners-Lee",
+      "source": "Long Live the Web (Scientific American)",
+      "year": 2010,
+      "tags": [
+        "decentralization",
+        "web"
+      ]
+    },
+    {
+      "id": "stallman-004",
+      "text": "Copying all or parts of a program is as natural to a programmer as breathing, and as productive. It ought to be as free.",
+      "author": "Richard Stallman",
+      "source": "The GNU Manifesto",
+      "year": 1985,
+      "tags": [
+        "freesoftware",
+        "gnu",
+        "sharing"
+      ]
+    },
+    {
+      "id": "stallman-005",
+      "text": "I consider that the golden rule requires that if I like a program I must share it with other people who like it. Software sellers want to divide the users and conquer them, making each user agree not to share with others. I refuse to break solidarity with other users in this way.",
+      "author": "Richard Stallman",
+      "source": "The GNU Manifesto",
+      "year": 1985,
+      "tags": [
+        "freesoftware",
+        "gnu",
+        "solidarity"
+      ]
+    },
+    {
+      "id": "doctorow-003",
+      "text": "The computers I love are being co-opted, used to spy on us, control us, snitch on us.",
+      "author": "Cory Doctorow",
+      "source": "Little Brother (Introduction)",
+      "year": 2008,
+      "tags": [
+        "surveillance",
+        "technology",
+        "control"
+      ]
+    },
+    {
+      "id": "doctorow-004",
+      "text": "If you love freedom, if you think the human condition is dignified by privacy, by the right to be left alone, by the right to explore your weird ideas provided you don't hurt others, then you have common cause with the kids whose web-browsers and cell phones are being used to lock them up and follow them around.",
+      "author": "Cory Doctorow",
+      "source": "Little Brother (Introduction)",
+      "year": 2008,
+      "tags": [
+        "privacy",
+        "freedom",
+        "surveillance"
+      ]
+    },
+    {
+      "id": "doctorow-005",
+      "text": "It's not about doing something shameful. It's about doing something private. It's about your life belonging to you.",
+      "author": "Cory Doctorow",
+      "source": "Little Brother",
+      "year": 2008,
+      "tags": [
+        "privacy",
+        "nothingtohide",
+        "autonomy"
+      ]
+    },
+    {
+      "id": "bunnie-huang-001",
+      "text": "First, I own the things that I buy. If someone can tell me what I can and can't run on my hardware, then I don't own it.",
+      "author": "Andrew \"bunnie\" Huang",
+      "source": "Afterword to Little Brother",
+      "year": 2008,
+      "tags": [
+        "righttorepair",
+        "ownership",
+        "hacking"
+      ]
+    },
+    {
+      "id": "brandeis-001",
+      "text": "They conferred, as against the government, the right to be let alone—the most comprehensive of rights and the right most valued by civilized men.",
+      "author": "Louis D. Brandeis",
+      "source": "Olmstead v. United States (dissent)",
+      "year": 1928,
+      "tags": [
+        "privacy",
+        "law",
+        "fourthamendment"
+      ]
+    },
+    {
+      "id": "brandeis-002",
+      "text": "Experience should teach us to be most on our guard to protect liberty when the government's purposes are beneficent. Men born to freedom are naturally alert to repel invasion of their liberty by evil-minded rulers. The greatest dangers to liberty lurk in insidious encroachment by men of zeal, well-meaning but without understanding.",
+      "author": "Louis D. Brandeis",
+      "source": "Olmstead v. United States (dissent)",
+      "year": 1928,
+      "tags": [
+        "liberty",
+        "government",
+        "surveillance"
+      ]
+    },
+    {
+      "id": "brandeis-003",
+      "text": "Our government is the potent, the omnipresent teacher. For good or for ill, it teaches the whole people by its example. Crime is contagious. If the government becomes a lawbreaker, it breeds contempt for law; it invites every man to become a law unto himself; it invites anarchy.",
+      "author": "Louis D. Brandeis",
+      "source": "Olmstead v. United States (dissent)",
+      "year": 1928,
+      "tags": [
+        "government",
+        "law",
+        "ruleoflaw"
+      ]
+    },
+    {
+      "id": "warren-brandeis-001",
+      "text": "Instantaneous photographs and newspaper enterprise have invaded the sacred precincts of private and domestic life; and numerous mechanical devices threaten to make good the prediction that \"what is whispered in the closet shall be proclaimed from the house-tops.\"",
+      "author": "Samuel D. Warren and Louis D. Brandeis",
+      "source": "The Right to Privacy (Harvard Law Review)",
+      "year": 1890,
+      "tags": [
+        "privacy",
+        "technology",
+        "law"
+      ]
+    },
+    {
+      "id": "roberts-001",
+      "text": "Our answer to the question of what police must do before searching a cell phone seized incident to an arrest is accordingly simple—get a warrant.",
+      "author": "John G. Roberts Jr.",
+      "source": "Riley v. California (opinion of the Court)",
+      "year": 2014,
+      "tags": [
+        "fourthamendment",
+        "law",
+        "privacy"
+      ]
+    },
+    {
+      "id": "sotomayor-001",
+      "text": "Awareness that the Government may be watching chills associational and expressive freedoms. And the Government's unrestrained power to assemble data that reveal private aspects of identity is susceptible to abuse.",
+      "author": "Sonia Sotomayor",
+      "source": "United States v. Jones (concurrence)",
+      "year": 2012,
+      "tags": [
+        "surveillance",
+        "freespeech",
+        "law"
+      ]
+    },
+    {
+      "id": "bruce-schneier-005",
+      "text": "Too many wrongly characterize the debate as \"security versus privacy.\" The real choice is liberty versus control.",
+      "author": "Bruce Schneier",
+      "source": "The Eternal Value of Privacy",
+      "year": 2006,
+      "tags": [
+        "privacy",
+        "security",
+        "liberty"
+      ]
+    },
+    {
+      "id": "bruce-schneier-006",
+      "text": "Privacy is an inherent human right, and a requirement for maintaining the human condition with dignity and respect.",
+      "author": "Bruce Schneier",
+      "source": "The Eternal Value of Privacy",
+      "year": 2006,
+      "tags": [
+        "privacy",
+        "nothingtohide",
+        "humanrights"
+      ]
+    },
+    {
+      "id": "bruce-schneier-007",
+      "text": "Watch someone long enough, and you'll find something to arrest—or just blackmail—with.",
+      "author": "Bruce Schneier",
+      "source": "The Eternal Value of Privacy",
+      "year": 2006,
+      "tags": [
+        "surveillance",
+        "power",
+        "privacy"
+      ]
+    },
+    {
+      "id": "bruce-schneier-008",
+      "text": "Widespread police surveillance is the very definition of a police state. And that's why we should champion privacy even when we have nothing to hide.",
+      "author": "Bruce Schneier",
+      "source": "The Eternal Value of Privacy",
+      "year": 2006,
+      "tags": [
+        "surveillance",
+        "policestate",
+        "nothingtohide"
+      ]
+    },
+    {
+      "id": "bruce-schneier-009",
+      "text": "The FBI paints this as a trade-off between security and privacy. It's not. It's a trade-off between more security and less security.",
+      "author": "Bruce Schneier",
+      "source": "The Value of Encryption (The Ripon Forum)",
+      "year": 2016,
+      "tags": [
+        "encryption",
+        "backdoors",
+        "security"
+      ]
+    },
+    {
+      "id": "bruce-schneier-010",
+      "text": "If only dissidents use encryption in a country, that country's authorities have an easy way of identifying them. But if everyone uses it all of the time, encryption ceases to be a signal.",
+      "author": "Bruce Schneier",
+      "source": "Why We Encrypt",
+      "year": 2015,
+      "tags": [
+        "encryption",
+        "dissent",
+        "privacy"
+      ]
+    },
+    {
+      "id": "bruce-schneier-011",
+      "text": "Trading privacy for security is stupid enough; not getting any actual security in the bargain is even stupider.",
+      "author": "Bruce Schneier",
+      "source": "Afterword to Little Brother",
+      "year": 2008,
+      "tags": [
+        "privacy",
+        "security",
+        "surveillance"
+      ]
+    },
+    {
+      "id": "snowden-011",
+      "text": "Your rights matter because you never know when you're going to need them.",
+      "author": "Edward Snowden",
+      "source": "TED2014",
+      "year": 2014,
+      "tags": [
+        "rights",
+        "nothingtohide",
+        "privacy"
+      ]
+    },
+    {
+      "id": "snowden-012",
+      "text": "We require warrants to be based on probable cause or some kind of individualized suspicion because we recognize that trusting anybody, any government authority, with the entirety of human communications in secret and without oversight is simply too great a temptation to be ignored.",
+      "author": "Edward Snowden",
+      "source": "TED2014",
+      "year": 2014,
+      "tags": [
+        "warrants",
+        "surveillance",
+        "oversight"
+      ]
+    },
+    {
+      "id": "snowden-013",
+      "text": "Journalism is not a crime, communication is not a crime, and we should not be monitored in our everyday activities.",
+      "author": "Edward Snowden",
+      "source": "TED2014",
+      "year": 2014,
+      "tags": [
+        "journalism",
+        "surveillance",
+        "freedom"
+      ]
+    },
+    {
+      "id": "greenwald-001",
+      "text": "…a society in which people can be monitored at all times is a society that breeds conformity and obedience and submission, which is why every tyrant, the most overt to the most subtle, craves that system.",
+      "author": "Glenn Greenwald",
+      "source": "Why privacy matters (TEDGlobal 2014)",
+      "year": 2014,
+      "tags": [
+        "surveillance",
+        "conformity",
+        "tyranny"
+      ]
+    },
+    {
+      "id": "greenwald-002",
+      "text": "Equally critical is that the measure of how free a society is is not how it treats its good, obedient, compliant citizens, but how it treats its dissidents and those who resist orthodoxy.",
+      "author": "Glenn Greenwald",
+      "source": "Why privacy matters (TEDGlobal 2014)",
+      "year": 2014,
+      "tags": [
+        "dissent",
+        "freedom",
+        "privacy"
+      ]
+    },
+    {
+      "id": "solove-001",
+      "text": "But when confronted with the plurality of privacy problems implicated by government data collection and use beyond surveillance and disclosure, the \"nothing to hide\" argument, in the end, has nothing to say.",
+      "author": "Daniel J. Solove",
+      "source": "'I've Got Nothing to Hide' and Other Misunderstandings of Privacy",
+      "year": 2007,
+      "tags": [
+        "nothingtohide",
+        "privacy",
+        "surveillance"
+      ]
+    },
+    {
+      "id": "phil-zimmermann-010",
+      "text": "This is unsettling because in a democracy, it is possible for bad people to occasionally get elected-- sometimes very bad people. Normally, a well-functioning democracy has ways to remove these people from power. But the wrong technology infrastructure could allow such a future government to watch every move anyone makes to oppose it. It could very well be the last government we ever elect.",
+      "author": "Phil Zimmermann",
+      "source": "Testimony to the U.S. Senate",
+      "year": 1996,
+      "tags": [
+        "surveillance",
+        "democracy",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "phil-zimmermann-011",
+      "text": "When making public policy decisions about new technologies for the government, I think one should ask oneself which technologies would best strengthen the hand of a police state. Then, do not allow the government to deploy those technologies. This is simply a matter of good civic hygiene.",
+      "author": "Phil Zimmermann",
+      "source": "Testimony to the U.S. Senate",
+      "year": 1996,
+      "tags": [
+        "policestate",
+        "policy",
+        "technology"
+      ]
+    },
+    {
+      "id": "phil-zimmermann-012",
+      "text": "If we do nothing, new technologies will give the government new automatic surveillance capabilities that Stalin could never have dreamed of. The only way to hold the line on privacy in the information age is strong cryptography.",
+      "author": "Phil Zimmermann",
+      "source": "Testimony to the U.S. Senate",
+      "year": 1996,
+      "tags": [
+        "cryptography",
+        "surveillance",
+        "privacy"
+      ]
+    },
+    {
+      "id": "tim-cook-001",
+      "text": "We have even put that data out of our own reach, because we believe the contents of your iPhone are none of our business.",
+      "author": "Tim Cook",
+      "source": "A Message to Our Customers",
+      "year": 2016,
+      "tags": [
+        "encryption",
+        "privacy"
+      ]
+    },
+    {
+      "id": "tim-cook-002",
+      "text": "Criminals and bad actors will still encrypt, using tools that are readily available to them.",
+      "author": "Tim Cook",
+      "source": "A Message to Our Customers",
+      "year": 2016,
+      "tags": [
+        "encryption",
+        "backdoors"
+      ]
+    },
+    {
+      "id": "moxie-008",
+      "text": "We should accept the premise that people will not run their own servers by designing systems that can distribute trust without having to distribute infrastructure.",
+      "author": "Moxie Marlinspike",
+      "source": "My first impressions of web3",
+      "year": 2022,
+      "tags": [
+        "decentralization",
+        "cryptography",
+        "web3"
+      ]
+    },
+    {
+      "id": "moxie-009",
+      "text": "One of the surprising things to me about web3, despite being built on “crypto,” is how little cryptography seems to be involved!",
+      "author": "Moxie Marlinspike",
+      "source": "My first impressions of web3",
+      "year": 2022,
+      "tags": [
+        "cryptography",
+        "web3"
+      ]
+    },
+    {
+      "id": "moxie-010",
+      "text": "Instead of teaching the rest of the world cryptography, we wanted to see if we could develop cryptography that worked for the rest of the world.",
+      "author": "Moxie Marlinspike",
+      "source": "Signal Foundation (Signal blog)",
+      "year": 2018,
+      "tags": [
+        "signal",
+        "cryptography",
+        "usability"
+      ]
+    },
+    {
+      "id": "moxie-011",
+      "text": "We don’t believe that privacy is about austerity, or that a culture of sharing and communication should mean that privacy is a thing of the past.",
+      "author": "Moxie Marlinspike",
+      "source": "Private contact discovery for Signal (Signal blog)",
+      "year": 2017,
+      "tags": [
+        "signal",
+        "privacy"
+      ]
+    },
+    {
+      "id": "moxie-012",
+      "text": "So while it’s nice that I’m able to host my own email, that’s also the reason why my email isn’t end-to-end encrypted, and probably never will be.",
+      "author": "Moxie Marlinspike",
+      "source": "Reflections: The ecosystem is moving (Signal blog)",
+      "year": 2016,
+      "tags": [
+        "federation",
+        "encryption",
+        "signal"
+      ]
+    },
+    {
+      "id": "meredith-whittaker-001",
+      "text": "Let me be blunt: encryption is either broken for everyone, or it works for everyone. There is no way to create a safe backdoor.",
+      "author": "Meredith Whittaker",
+      "source": "Signal blog",
+      "year": 2023,
+      "tags": [
+        "encryption",
+        "backdoors",
+        "signal"
+      ]
+    },
+    {
+      "id": "meredith-whittaker-002",
+      "text": "But we cannot let well-meaning emotions lead us to authoritarian futures.",
+      "author": "Meredith Whittaker",
+      "source": "Signal blog",
+      "year": 2023,
+      "tags": [
+        "surveillance",
+        "authoritarianism",
+        "policy"
+      ]
+    },
+    {
+      "id": "keys-under-doormats-001",
+      "text": "A law enforcement backdoor into a social network is also a vulnerability open to attack and abuse.",
+      "author": "Abelson, Diffie, Schneier et al.",
+      "source": "Keys Under Doormats (MIT CSAIL)",
+      "year": 2015,
+      "tags": [
+        "backdoors",
+        "security"
+      ]
+    },
+    {
+      "id": "matthew-green-001",
+      "text": "If you don’t trust the provider, and the provider chooses the (hidden) algorithm, then all the cryptography in the world won’t save you.",
+      "author": "Matthew Green",
+      "source": "A Few Thoughts on Cryptographic Engineering",
+      "year": 2019,
+      "tags": [
+        "cryptography",
+        "trust"
+      ]
+    },
+    {
+      "id": "matthew-green-002",
+      "text": "And systems designed for surveillance should contemplate their own misuse.",
+      "author": "Matthew Green",
+      "source": "A Few Thoughts on Cryptographic Engineering",
+      "year": 2019,
+      "tags": [
+        "surveillance",
+        "design"
+      ]
+    },
+    {
+      "id": "vitalik-buterin-001",
+      "text": "Privacy is an important guarantor of decentralization: whoever has the information has the power, ergo we need to avoid centralized control over information.",
+      "author": "Vitalik Buterin",
+      "source": "Why I support privacy",
+      "year": 2025,
+      "tags": [
+        "privacy",
+        "decentralization",
+        "power"
+      ]
+    },
+    {
+      "id": "vitalik-buterin-002",
+      "text": "By far the safest approach to handling large-scale data is to centrally collect as little of it as possible in the first place.",
+      "author": "Vitalik Buterin",
+      "source": "Why I support privacy",
+      "year": 2025,
+      "tags": [
+        "privacy",
+        "data"
+      ]
+    },
+    {
+      "id": "fiatjaf-002",
+      "text": "It doesn't rely on any trusted central server, hence it is resilient; it is based on cryptographic keys and signatures, so it is tamperproof; it does not rely on P2P techniques, and therefore it works.",
+      "author": "fiatjaf",
+      "source": "Nostr protocol README",
+      "year": 2020,
+      "tags": [
+        "nostr",
+        "censorship-resistance",
+        "decentralization"
+      ]
+    },
+    {
+      "id": "fiatjaf-003",
+      "text": "A relay can block one user from publishing anything there, but that has no effect on them as they can still publish to other relays. Since users are identified by a public key they don't lose their identities and their follower base when they get banned.",
+      "author": "fiatjaf",
+      "source": "Nostr protocol README",
+      "year": 2020,
+      "tags": [
+        "nostr",
+        "censorship-resistance",
+        "relays"
+      ]
+    },
+    {
+      "id": "eff-001",
+      "text": "But it’s simply not end-to-end encryption if a company’s software is sitting on one of the “ends” silently looking over your shoulder and pre-filtering all the messages you send.",
+      "author": "Electronic Frontier Foundation",
+      "source": "Don’t Let Encrypted Messaging Become a Hollow Promise",
+      "year": 2019,
+      "tags": [
+        "encryption",
+        "clientsidescanning"
+      ]
+    },
+    {
+      "id": "eff-002",
+      "text": "Apple can explain at length how its technical implementation will preserve privacy and security in its proposed backdoor, but at the end of the day, even a thoroughly documented, carefully thought-out, and narrowly-scoped backdoor is still a backdoor.",
+      "author": "Electronic Frontier Foundation",
+      "source": "Apple's Plan to \"Think Different\" About Encryption Opens a Backdoor to Your Private Life",
+      "year": 2021,
+      "tags": [
+        "backdoors",
+        "apple",
+        "encryption"
+      ]
+    },
+    {
+      "id": "antonopoulos-004",
+      "text": "Bitcoin in a sense is the perfect form of money for the Internet because it is fast, secure, and borderless.",
+      "author": "Andreas M. Antonopoulos",
+      "source": "Mastering Bitcoin",
+      "year": 2014,
+      "tags": [
+        "bitcoin",
+        "money"
+      ]
+    },
+    {
+      "id": "jameson-lopp-001",
+      "text": "Ceding freedom is a one-way street; no authority that is granted expanded powers should ever be expected to give them up.",
+      "author": "Jameson Lopp",
+      "source": "Reflections on 9/11",
+      "year": 2026,
+      "tags": [
+        "liberty",
+        "surveillance",
+        "government"
+      ]
+    },
+    {
+      "id": "jameson-lopp-002",
+      "text": "There was no permanent record, even though adults warned us there was one. You could start over. You could move on. The past did not have a search function.",
+      "author": "Jameson Lopp",
+      "source": "The Last Untracked Generation",
+      "year": 2026,
+      "tags": [
+        "privacy",
+        "surveillance"
       ]
     }
   ]
